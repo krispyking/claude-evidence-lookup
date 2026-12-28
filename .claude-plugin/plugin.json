@@ -1,0 +1,14 @@
+{
+  "name": "evidence-lookup",
+  "displayName": "Evidence Lookup",
+  "version": "0.1.0",
+  "description": "A cautious, information-only evidence lookup for clinicians and researchers. Summarises published biomarker and compound evidence in explicit tiers, with citations and contraindication gates; no diagnosis, no dosing, no personal health data.",
+  "author": {
+    "name": "LifeScan AI",
+    "url": "https://lifescan.ai"
+  },
+  "homepage": "https://lifescan.ai",
+  "repository": "https://github.com/krispyking/claude-evidence-lookup",
+  "license": "MIT",
+  "documentationUrl": "https://github.com/krispyking/claude-evidence-lookup"
+}
